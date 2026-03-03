@@ -20,9 +20,4 @@ O programa oferece uma interface via console com 7 opções de interação:
 * **ExchangeRate-API**: Interface de programação que fornece as taxas de câmbio em tempo real.
 * **HttpClient/HttpRequest**: Para realizar as requisições à API.
 
-##  Como rodar o projeto
 
-1. Certifique-se de ter o **JDK 17** ou superior instalado.
-2. Clone este repositório:
-   ```bash
-   git clone [https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git](https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git)
